@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marissa Zuniga, UX and AI experience design</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"@material/web/all.js":"https://cdn.jsdelivr.net/npm/@material/web@2.5.0/all.js/+esm","@material/web/typography/md-typescale-styles.js":"https://cdn.jsdelivr.net/npm/@material/web@2.5.0/typography/md-typescale-styles.js/+esm"}}</script>
+<script type="module">
+import '@material/web/all.js';
+import {styles as typescaleStyles} from '@material/web/typography/md-typescale-styles.js';
+document.adoptedStyleSheets.push(typescaleStyles.styleSheet);
+</script>
+<style>
+:root{--navy:#121F36;--peri:#D6246E;--coral:#E8603C;--gray:#FAFAFA;--line:#D2D2D7;color-scheme:light;--md-ref-typeface-brand:Roboto;--md-ref-typeface-plain:Roboto;--md-sys-color-primary:#121F36;--md-sys-color-on-primary:#fff;--md-sys-color-outline:#121F36}
+*{box-sizing:border-box}body,h1,h2,h3,p,ul,figure,blockquote{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%}
+body{background:#fff;color:var(--navy);font:400 18px/1.55 Roboto,system-ui,sans-serif}a{color:var(--peri)}
+h1,h2,h3{letter-spacing:.5px;line-height:1.15;text-wrap:balance}h2{font-size:clamp(30px,4vw,44px)}
+.w{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}nav b{font-size:24px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:24px;padding-bottom:64px}
+h1{font-size:clamp(42px,6vw,72px);margin-bottom:28px}.role{font-weight:700;margin-bottom:8px}.hero p{max-width:52ch}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero img{width:100%;height:auto;aspect-ratio:14/15;border-radius:12px}
+.co{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.co ul{display:flex;flex-wrap:wrap;gap:8px 36px;padding-top:18px;padding-bottom:18px}.co li:first-child{font-weight:700}
+.work{padding-top:80px;padding-bottom:88px}.work h2{margin-bottom:32px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--navy)}
+.card:hover h3{text-decoration:underline;text-decoration-color:var(--peri);text-underline-offset:4px}.card:focus-visible{outline:3px solid var(--peri)}
+.pic{position:relative;background:var(--gray)}.pic img{width:100%;height:auto;aspect-ratio:4/3}.pic ul{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px}.pic li{background:var(--navy);color:#fff;font-size:13px;padding:3px 8px}
+.tx{padding:24px;border-top:1px solid var(--line)}.tx h3{font-size:21px;margin-bottom:10px}.tx p{font-size:16px}
+.say{background:var(--gray)}.say .w{padding-top:72px;padding-bottom:72px}figure{display:grid;grid-template-columns:2fr 1fr;gap:40px;padding-top:32px;margin-top:32px;border-top:1px solid var(--line)}blockquote{font-size:23px;line-height:1.45}
+.ask{padding-top:72px;padding-bottom:72px}.ask p{margin:12px 0 24px}
+footer{background:var(--navy);color:#fff}footer .w{padding-top:52px;padding-bottom:52px}footer a{color:#fff;margin-right:24px}footer p{margin-top:14px}
+.top{background:var(--navy);color:#fff}
+.top md-filled-button{--md-sys-color-primary:#D6246E;--md-sys-color-on-primary:#fff}
+.top md-outlined-button{--md-sys-color-primary:#fff;--md-sys-color-outline:#fff}
+h1 em{font-style:normal;color:#EAEDFF}
+.co{background:var(--peri);color:#fff;border:0}.say{background:var(--gray)}.ask{background:#EAEDFF}
+.ask md-outlined-button{--md-sys-color-primary:#D6246E;--md-sys-color-outline:#D6246E}
+h1 em{color:#FF6FA8}
+.top md-filled-button{--md-sys-color-primary:#D6246E}
+.co{background:#D6246E}
+.ask{background:#FDEAF2}.ask md-outlined-button{--md-sys-color-primary:#B01C59;--md-sys-color-outline:#B01C59}
+@media(max-width:800px){.hero,.grid,figure{grid-template-columns:1fr;gap:24px}.w{padding-left:20px;padding-right:20px}}
+.nl{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px 28px}nav .nl a{color:inherit;text-decoration:none;font-size:16px;font-weight:500}nav .nl a:hover{text-decoration:underline}
+.co{background:#fff;color:var(--navy);border-top:0;border-bottom:1px solid var(--line)}
+</style><style>.card{position:relative;overflow:visible;background:#fff;--md-elevation-level:1;--md-elevation-shadow-color:#121F36;--md-ripple-hover-color:#D6246E;--md-ripple-pressed-color:#D6246E;--md-ripple-hover-opacity:.04;transition:transform .2s}
+.card:hover,.card:focus-visible{--md-elevation-level:5;transform:translateY(-6px)}.card md-elevation{transition-duration:.2s}
+.card>.pic{border-radius:11px 11px 0 0;overflow:hidden}@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}}</style><style>blockquote::before{content:"\201C"}blockquote::after{content:"\201D"}</style><style id="mob">@media(max-width:520px){nav:not(.crumbs){flex-wrap:wrap;row-gap:14px}nav>a,nav>b{white-space:nowrap}nav:not(.crumbs) .nl{justify-content:flex-start;gap:8px 18px;width:100%}h1,h2,h3{overflow-wrap:break-word}footer p{display:flex;flex-wrap:wrap;gap:8px 20px}footer a{overflow-wrap:anywhere}.two,.list,.stats,.pair,.plain,.steps{min-width:0}.two>*,.list>*,.stats>*,.pair>*{min-width:0}}@media(max-width:360px){dl{grid-template-columns:90px minmax(0,1fr)}.two,.list,.stats,.pair,.steps{grid-template-columns:minmax(0,1fr)!important}}</style></head><body>
+<div class="top"><nav class="w"><b>Marissa Z.</b><div class="nl"><a href="#work">View case studies</a><a href="Marissa-Zuniga-Resume.pdf" target="_blank">Resume</a><md-filled-button href="#contact">Let's connect</md-filled-button></div></nav>
+<header class="w hero"><div><h1><em>Results</em>, not just pretty screens.</h1><p class="role">Senior Product Designer, AI Experience Design</p><p>I design products that save companies money, make teams faster, and give leaders the clarity to make million-dollar decisions. 5+ years in product and UX design, built on hands-on operations and customer leadership.</p><div class="acts"><md-filled-button id="go">View case studies</md-filled-button><md-outlined-button href="Marissa-Zuniga-Resume.pdf" target="_blank">Download resume</md-outlined-button></div></div>
+<img src="img/hero.jpg" alt="Marissa Zuniga in a black blazer, smiling" width="1400" height="1500"></header></div>
+<div class="co"><ul class="w"><li>Where I've worked</li><li>JPMorgan Chase</li><li>EA Sports</li><li>Kika</li><li>Sephora</li><li>PayPal</li><li>Ryder System</li></ul></div>
+<main class="w work" id="work"><h2>Case studies</h2><div class="grid"><a class="card" href="real-estate/"><md-elevation aria-hidden="true"></md-elevation><md-ripple></md-ripple><div class="pic"><img src="img/realestate-green.jpg" alt="Real estate user journey map and use flow" width="1200" height="900"><ul><li>Finance</li><li>Enterprise</li><li>NDA protected</li></ul></div><div class="tx"><h3>Real estate optimization: making it easier and faster for real estate teams to spot problems and take action</h3><p>Led design for a complex enterprise tool, improving workflow efficiency and collaboration for the Real Estate team.</p></div></a><a class="card" href="peachy-path/"><md-elevation aria-hidden="true"></md-elevation><md-ripple></md-ripple><div class="pic"><img src="img/peachy.jpg" alt="Peachy Path phone screens showing nearby places and a safest walking path" width="1200" height="900"><ul><li>Travel</li><li>Mobile app</li><li>AI</li></ul></div><div class="tx"><h3>Turned fear of the unknown into confident exploring with an AI-assisted walking app.</h3><p>From an AR restaurant finder to a walking-safety app. One research insight, fear of the walk itself, reshaped the product.</p></div></a><a class="card" href="borges/"><md-elevation aria-hidden="true"></md-elevation><md-ripple></md-ripple><div class="pic"><img src="img/borges.jpg" alt="Borges Designs customer journey map" width="1200" height="900"><ul><li>Retail</li><li>Responsive website</li></ul></div><div class="tx"><h3>Created an easier way to buy custom furniture online, increasing sales 20% and website visitors 87%</h3><p>Led research and a redesign built around an online consultation that speaks the customer's language, with 80% fewer calls about work Borges doesn't do.</p></div></a><a class="card" href="kika/"><md-elevation aria-hidden="true"></md-elevation><md-ripple></md-ripple><div class="pic"><img src="img/kika-b.jpg" alt="Kika keyboard app screen and navigation wireframes" width="1200" height="900"><ul><li>Retail</li><li>Mobile app</li></ul></div><div class="tx"><h3>Uncovered what was costing Kika its U.S. users, and redesigned navigation to improve the experience</h3><p>A mobile keyboard app with 300M+ installs globally. Tight deadlines and minimal resources.</p></div></a></div></main>
+<section class="say"><div class="w"><h2>What leaders say</h2><figure><blockquote>You were given a tough challenge and handled it with confidence. I've loved working with you and am so impressed with how you've built strong relationships across your product team.</blockquote><figcaption><b>Sydney Kramm</b><br>VP, UX Design · JPMorgan Chase</figcaption></figure><figure><blockquote>She exceeded our expectations at a critical time for our company. Her use of data to inform her designs made her an asset to our team.</blockquote><figcaption><b>Mark Richardson</b><br>US General Manager · Kika Tech</figcaption></figure><figure><blockquote>It was great working with you. You really transformed our website. We saw an increase in sales from homeowners and website visitors during the first year.</blockquote><figcaption><b>Dan Borges</b><br>Owner · Borges Designs Inc.</figcaption></figure></div></section>
+<footer id="contact"><div class="w"><h2>Let's build something useful.</h2><p><a href="mailto:mzdesignuxui@gmail.com">mzdesignuxui@gmail.com</a><a href="https://www.linkedin.com/in/marissazuniga/">LinkedIn</a></p></div></footer>
+<script>document.getElementById("go").addEventListener("click",()=>document.getElementById("work").scrollIntoView())</script><style>.zm{cursor:zoom-in}.zm:focus-visible{outline:3px solid #D6246E;outline-offset:3px}
+dialog.lb{width:96vw;max-width:96vw;height:92vh;max-height:92vh;padding:56px 16px 16px;border:0;border-radius:8px;background:#fff;overflow:auto}
+dialog.lb::backdrop{background:rgba(18,31,54,.85)}dialog.lb>button{position:fixed;top:calc(4vh + 12px);right:calc(2vw + 16px);font:500 15px Roboto,system-ui,sans-serif;background:#121F36;color:#fff;border:0;border-radius:20px;padding:8px 18px;cursor:pointer}
+dialog.lb img{display:block;margin:0 auto;max-width:100%;max-height:100%;height:auto;width:auto;cursor:zoom-in}dialog.lb img.full{max-width:none;max-height:none;cursor:zoom-out}dialog.lb .app,dialog.lb .win{margin:0 auto}</style>
+<script>(()=>{const d=document.createElement('dialog');d.className='lb';d.setAttribute('aria-label','Larger view');d.innerHTML='<button type="button">Close</button><div style="height:100%"></div>';document.body.appendChild(d);
+const box=d.lastChild;d.firstChild.onclick=()=>d.close();d.onclick=e=>{if(e.target===d||e.target===box)d.close()};
+const open=el=>{const c=el.cloneNode(true);c.classList.remove('zm');c.removeAttribute('tabindex');c.removeAttribute('role');box.replaceChildren(c);d.showModal();
+if(c.tagName==='IMG'){c.onclick=()=>c.classList.toggle('full')}else{const w=el.offsetWidth,h=el.offsetHeight;c.style.width=w+'px';c.style.maxWidth='none';c.style.zoom=Math.max(1,Math.min(box.clientWidth/w,box.clientHeight/h))}};
+document.querySelectorAll('img, .app, .win').forEach(el=>{if(el.closest('a'))return;el.classList.add('zm');el.tabIndex=0;el.setAttribute('role','button');el.title='Click to enlarge';el.addEventListener('click',()=>open(el));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el)}})})})();</script>
+<script id="start-top">(()=>{try{history.scrollRestoration='manual'}catch(e){}
+const top=()=>{if(location.hash)return;scrollTo(0,0);document.documentElement.scrollIntoView()};
+addEventListener('pageshow',top);addEventListener('load',top);
+document.addEventListener('click',e=>{if(e.composedPath().some(n=>n.href&&String(n.href).includes('claude.ai/artifact/')))setTimeout(()=>scrollTo(0,0),0)})})();</script>
+</body></html>
